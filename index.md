@@ -6,8 +6,8 @@ title: App Privacy Policies
 
 Privacy policies for apps published by jyeom1017.
 
-| App | Policy |
-|---|---|
-| 탭탭 가계부 (TapTap Ledger) — `com.jyeom.tabtab` | [tabtab](./tabtab) |
+| App | Policy | Account Deletion |
+|---|---|---|
+| 탭탭 가계부 (TapTap Ledger) — `com.jyeom.tabtab` | [tabtab](./tabtab) | [delete account](./tabtab-delete-account) |
 
 Contact / 문의: jyeom1017@gmail.com
